@@ -61,6 +61,10 @@ Looking for internship and trainee opportunities where I can contribute, grow as
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Oracle VM VirtualBox](https://img.shields.io/badge/Oracle_VM_VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
+### 🤖 AI, Automation & Workflow Tools
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D5DF6?style=for-the-badge&logo=make&logoColor=white)
 
 ### 🎨 Design & Creative Tools
 
